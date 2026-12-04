@@ -95,7 +95,7 @@
 							<span v-if="importJobRunning">{{ t('integration_dropbox', 'Import job is currently running') }}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="loading-small" /></span>
 							<span v-else>{{ lastDropboxImportDate }}</span>
 							<br>
-							<span v-if="lastImportError">{{ t('integration_dropbox', 'An error occured during the import: {error}', {error: lastImportError}) }}</span>
+							<span v-if="lastImportError">{{ t('integration_dropbox', 'An error occurred during the import: {error}', {error: lastImportError}) }}</span>
 							<NcButton @click="onCancelDropboxImport">
 								<template #icon>
 									<CloseIcon />
