@@ -3,7 +3,7 @@ OC.L10N.register(
     {
     "Invalid access code" : "Ungültiger Zugangscode",
     "Dropbox" : "Dropbox",
-    "_%n file was imported from Dropbox storage._::_%n files were imported from Dropbox storage._" : ["%n Dateien wurde vom Dropbox-Speicher importiert.","%n Dateien wurden vom Dropbox-Speicher importiert."],
+    "_%n file was imported from Dropbox storage._::_%n files were imported from Dropbox storage._" : ["%n Datei wurde vom Dropbox-Speicher importiert.","%n Dateien wurden vom Dropbox-Speicher importiert."],
     "Bad HTTP method" : "Ungültige HTTP-Methode",
     "Bad credentials" : "Falsche Anmeldeinformationen",
     "Token is not valid anymore. Impossible to refresh it." : "Token ist nicht mehr gültig. Es kann nicht aktualisiert werden.",
@@ -14,7 +14,7 @@ OC.L10N.register(
     "Dropbox integration" : "Dropbox-Einbindung",
     "Import Dropbox data in Nextcloud" : "Dropbox-Daten nach Nextcloud importieren",
     "Dropbox integration allows you to automatically import your Dropbox files into Nextcloud." : "Mit der Dropbox-Integration können Sie Ihre Dropbox-Dateien automatisch in Nextcloud importieren.",
-    "Dropbox admin options saved" : "Dropbox Administrationseinstellungen gespeichert",
+    "Dropbox admin options saved" : "Dropbox-Administrationseinstellungen gespeichert",
     "Failed to save Dropbox admin options" : "Dropbox-Administrationseinstellungen konnten nicht gespeichert werden",
     "If you want your Nextcloud users to authenticate to Dropbox using your Dropbox OAuth app, create one in Dropbox." : "Wenn Ihre Nextcloud-Benutzer sich bei Dropbox mit Ihrer Dropbox-OAuth-App authentifizieren sollen, erstellen Sie eine in Dropbox.",
     "Dropbox developer settings" : "Dropbox Entwicklereinstellungen",
