@@ -4,6 +4,7 @@
  */
 
 import { createApp } from 'vue'
+import '@nextcloud/dialogs'
 import PersonalSettings from './components/PersonalSettings.vue'
 
 const app = createApp(PersonalSettings)
