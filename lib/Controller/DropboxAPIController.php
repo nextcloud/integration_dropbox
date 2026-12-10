@@ -8,6 +8,7 @@
 namespace OCA\Dropbox\Controller;
 
 use OCA\Dropbox\AppInfo\Application;
+use OCA\Dropbox\AuditLog\Operation;
 use OCA\Dropbox\Service\DropboxStorageAPIService;
 use OCA\Dropbox\Service\SecretService;
 use OCP\AppFramework\Controller;
@@ -16,6 +17,7 @@ use OCP\AppFramework\Http\Attribute\NoAdminRequired;
 use OCP\AppFramework\Http\DataResponse;
 
 use OCP\Config\IUserConfig;
+use OCP\EventDispatcher\IEventDispatcher;
 use OCP\IRequest;
 
 class DropboxAPIController extends Controller {
@@ -32,6 +34,7 @@ class DropboxAPIController extends Controller {
 		private DropboxStorageAPIService $dropboxStorageApiService,
 		private ?string $userId,
 		private SecretService $secretService,
+		private IEventDispatcher $eventDispatcher,
 	) {
 		parent::__construct($appName, $request);
 		$this->accessToken = $this->secretService->getEncryptedUserValue($this->userId, 'token');
@@ -77,6 +80,7 @@ class DropboxAPIController extends Controller {
 		if (isset($result['error'])) {
 			return new DataResponse($result['error'], Http::STATUS_UNAUTHORIZED);
 		}
+		$this->eventDispatcher->dispatchTyped(Operation::ImportStarted->event('Dropbox import was started for user %s', ['userId' => $this->userId]));
 
 		return new DataResponse($result);
 	}

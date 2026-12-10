@@ -8,6 +8,7 @@
 namespace OCA\Dropbox\Controller;
 
 use OCA\Dropbox\AppInfo\Application;
+use OCA\Dropbox\AuditLog\Operation;
 use OCA\Dropbox\Service\DropboxAPIService;
 
 use OCA\Dropbox\Service\SecretService;
@@ -18,6 +19,7 @@ use OCP\AppFramework\Http\Attribute\PasswordConfirmationRequired;
 use OCP\AppFramework\Http\DataResponse;
 
 use OCP\Config\IUserConfig;
+use OCP\EventDispatcher\IEventDispatcher;
 use OCP\IL10N;
 use OCP\IRequest;
 
@@ -29,6 +31,7 @@ class ConfigController extends Controller {
 		private SecretService $secretService,
 		private IL10N $l,
 		private DropboxAPIService $dropboxAPIService,
+		private IEventDispatcher $eventDispatcher,
 		private ?string $userId,
 	) {
 		parent::__construct($appName, $request);
@@ -67,6 +70,7 @@ class ConfigController extends Controller {
 			$this->userConfig->deleteUserConfig($this->userId, Application::APP_ID, 'email');
 			$this->userConfig->deleteUserConfig($this->userId, Application::APP_ID, 'token');
 			$this->userConfig->deleteUserConfig($this->userId, Application::APP_ID, 'refresh_token');
+			$this->eventDispatcher->dispatchTyped(Operation::AccountDisconnected->event('Dropbox account of user %s was disconnected', ['userId' => $this->userId]));
 		}
 		return new DataResponse(1);
 	}
@@ -80,11 +84,16 @@ class ConfigController extends Controller {
 	#[PasswordConfirmationRequired]
 	public function setAdminConfig(array $values): DataResponse {
 		// currently: client_id and client_secret
+		$changedKeys = [];
 		foreach ($values as $key => $value) {
 			if ($key === 'client_secret' && $value === 'dummySecret') {
 				continue;
 			}
 			$this->secretService->setEncryptedAppValue($key, $value);
+			$changedKeys[] = $key;
+		}
+		if ($changedKeys !== []) {
+			$this->eventDispatcher->dispatchTyped(Operation::AdminConfigUpdated->event('Dropbox integration admin settings %s were changed', ['changedKeys' => implode(', ', $changedKeys)]));
 		}
 		return new DataResponse(1);
 	}
@@ -138,6 +147,7 @@ class ConfigController extends Controller {
 				$this->userConfig->setValueString($this->userId, Application::APP_ID, 'user_name', '??', lazy: true);
 				$data['user_name'] = '??';
 			}
+			$this->eventDispatcher->dispatchTyped(Operation::AccountConnected->event('User %s connected Dropbox account %s', ['userId' => $this->userId, 'dropboxAccountId' => $result['account_id'] ?? null]));
 			return new DataResponse($data);
 		}
 
