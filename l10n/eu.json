@@ -45,7 +45,6 @@
     "Import Dropbox files" : "Inportatu Dropbox fitxategiak",
     "Your Dropbox storage is bigger than your remaining space left ({formSpace})" : "Zure Dropbox biltegia handiagoa da gelditzen zaizun lekua baino ({formSpace})",
     "Import job is currently running" : "Inportazio lana martxan dago",
-    "An error occured during the import: {error}" : "Errorea gertatu da inportazioan zehar: {error}",
     "Cancel Dropbox files import" : "Utzi bertan behera Dropbox inportazioa",
     "Your Dropbox storage is empty" : "Zure Dropbox biltegia hutsik dago",
     "_{amount} file imported_::_{amount} files imported_" : ["Fitxategi {amount} inportatu da","{amount} fitxategi inportatu dira"]

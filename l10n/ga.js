@@ -49,7 +49,6 @@ OC.L10N.register(
     "Import Dropbox files" : "Iompórtáil comhaid Dropbox",
     "Your Dropbox storage is bigger than your remaining space left ({formSpace})" : "Tá do stóras Dropbox níos mó ná an spás atá fágtha agat ({formSpace})",
     "Import job is currently running" : "Tá post iompórtála ar siúl faoi láthair",
-    "An error occured during the import: {error}" : "Tharla earráid le linn an iompórtála: {error}",
     "Cancel Dropbox files import" : "Cealaigh allmhairiú comhaid Dropbox",
     "Your Dropbox storage is empty" : "Tá do stóras Dropbox folamh",
     "_{amount} file imported_::_{amount} files imported_" : ["{amount} comhad iompórtáilte","{amount} comhad iompórtáilte","{amount} comhad iompórtáilte","{amount} comhad iompórtáilte","{amount} comhad iompórtáilte"]

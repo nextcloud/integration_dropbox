@@ -47,7 +47,6 @@
     "Import Dropbox files" : "Увези Dropbox фајлове",
     "Your Dropbox storage is bigger than your remaining space left ({formSpace})" : "Ваше Dropbox складиште је веће од преосталог слободног простора  ({formSpace})",
     "Import job is currently running" : "Тренутно се извршава посао увоза",
-    "An error occured during the import: {error}" : "Дошло је до грешке током увоза: {error}",
     "Cancel Dropbox files import" : "Откажи увоз Dropbox фајлова",
     "Your Dropbox storage is empty" : "Ваше Dropbox складиште је празно",
     "_{amount} file imported_::_{amount} files imported_" : ["увезен је {amount} фајл","увезена су {amount} фајла","увезено је {amount} фајлова"]

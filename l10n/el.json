@@ -47,7 +47,6 @@
     "Import Dropbox files" : "Εισαγωγή αρχείων Dropbox",
     "Your Dropbox storage is bigger than your remaining space left ({formSpace})" : "Ο αποθηκευτικός σας χώρος στο Dropbox είναι μεγαλύτερος από τον εναπομείναντα χώρο σας ({formSpace})",
     "Import job is currently running" : "Η εργασία εισαγωγής εκτελείται αυτήν τη στιγμή",
-    "An error occured during the import: {error}" : "Προέκυψε σφάλμα κατά την εισαγωγή: {error}",
     "Cancel Dropbox files import" : "Ακύρωση εισαγωγής αρχείων Dropbox",
     "Your Dropbox storage is empty" : "Ο αποθηκευτικός σας χώρος στ Dropbox είναι κενός",
     "_{amount} file imported_::_{amount} files imported_" : ["{amount} αρχείο εισαχθηκε","{amount} αρχεία εισαχθησαν"]

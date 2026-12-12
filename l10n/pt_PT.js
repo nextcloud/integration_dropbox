@@ -47,7 +47,6 @@ OC.L10N.register(
     "Import Dropbox files" : "Importar arquivos do Dropbox",
     "Your Dropbox storage is bigger than your remaining space left ({formSpace})" : "Seu armazenamento Dropbox é maior do que você tem disponível ({formSpace})",
     "Import job is currently running" : "O trabalho de importação está em execução no momento",
-    "An error occured during the import: {error}" : "Ocorreu um erro durante a importação: {error}",
     "Your Dropbox storage is empty" : "Seu armazenamento Dropbox está vazio"
 },
 "nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;");

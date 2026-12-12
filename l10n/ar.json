@@ -47,7 +47,6 @@
     "Import Dropbox files" : "إستيراد ملفات Dropbox",
     "Your Dropbox storage is bigger than your remaining space left ({formSpace})" : "مخزون Dropbox حجمه أكبر من مساحتك المتبقية ({formSpace})",
     "Import job is currently running" : "مهمة استيراد تجري حالياً",
-    "An error occured during the import: {error}" : "حدث خطأ أثناء الاستيراد: {error}",
     "Cancel Dropbox files import" : "إلغاء استيراد ملفات Dropbox",
     "Your Dropbox storage is empty" : "مخزن Dropbox الخاص بك فارغ",
     "_{amount} file imported_::_{amount} files imported_" : ["تم استيراد {amount} ملفات","تم استيراد {amount} ملف","تم استيراد {amount} ملفات","تم استيراد {amount} ملفات","تم استيراد {amount} ملف","تم استيراد {amount} ملفات"]

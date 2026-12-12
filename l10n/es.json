@@ -47,7 +47,6 @@
     "Import Dropbox files" : "Importar archivos de Dropbox",
     "Your Dropbox storage is bigger than your remaining space left ({formSpace})" : "Su almacenamiento Dropbox es más grande que el espacio que tiene disponible ({formSpace})",
     "Import job is currently running" : "El trabajo de importación está ejecutándose",
-    "An error occured during the import: {error}" : "Ocurrió un error durante la importación: {error}",
     "Cancel Dropbox files import" : "Cancelar la importación de archivos Dropbox",
     "Your Dropbox storage is empty" : "Su almacenamiento Dropbox está vacío",
     "_{amount} file imported_::_{amount} files imported_" : ["{amount} archivo importado","{amount} archivos importados","{amount} archivos importados"]

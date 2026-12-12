@@ -49,7 +49,6 @@ OC.L10N.register(
     "Import Dropbox files" : "Importa els fitxers de Dropbox",
     "Your Dropbox storage is bigger than your remaining space left ({formSpace})" : "El vostre emmagatzematge de Dropbox és més gran que l'espai que us queda ({formSpace})",
     "Import job is currently running" : "La tasca d'importació s'està executant",
-    "An error occured during the import: {error}" : "S'ha produït un error durant la importació: {error}",
     "Cancel Dropbox files import" : "Cancel·la la importació dels fitxers de Dropbox",
     "Your Dropbox storage is empty" : "El vostre emmagatzematge de Dropbox és buit",
     "_{amount} file imported_::_{amount} files imported_" : ["{amount} fitxer importat","{amount} fitxers importats"]

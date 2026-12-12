@@ -47,7 +47,6 @@ OC.L10N.register(
     "Import Dropbox files" : "Importar archivos de Dropbox",
     "Your Dropbox storage is bigger than your remaining space left ({formSpace})" : "Tu almacenamiento de Dropbox es más grande que el espacio restante que tienes disponible ({formSpace})",
     "Import job is currently running" : "El proceso de importación está en curso",
-    "An error occured during the import: {error}" : "Se produjo un error durante la importación: {error}",
     "Cancel Dropbox files import" : "Cancelar la importación de archivos de Dropbox",
     "Your Dropbox storage is empty" : "Tu almacenamiento de Dropbox está vacío",
     "_{amount} file imported_::_{amount} files imported_" : ["{amount} archivo importado","{amount} archivos importados","{amount} archivos importados"]

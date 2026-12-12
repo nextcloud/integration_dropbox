@@ -49,7 +49,6 @@ OC.L10N.register(
     "Import Dropbox files" : "Importovať súbory z Dropboxu",
     "Your Dropbox storage is bigger than your remaining space left ({formSpace})" : "Váš ukladací priestor Dropbox je väčší ako voľné miesto ({formSpace})",
     "Import job is currently running" : "Importovanie práve prebieha",
-    "An error occured during the import: {error}" : "Pri importovaní nastala chyba: {error}",
     "Cancel Dropbox files import" : "Zrušiť importovanie súborov z Dropboxu",
     "Your Dropbox storage is empty" : "Vaše úložisko Dropbox je prázdne",
     "_{amount} file imported_::_{amount} files imported_" : ["{amount} importovaný súbor","{amount} importovaných súborov","{amount} importovaných súborov","{amount} importovaných súborov"]

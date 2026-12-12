@@ -49,7 +49,6 @@ OC.L10N.register(
     "Import Dropbox files" : "Impordi Drpboxi faile",
     "Your Dropbox storage is bigger than your remaining space left ({formSpace})" : "Sinu Dropboxi andmeruum on suurem, kui vaba ruum siin serveris ({formSpace})",
     "Import job is currently running" : "Importimine on hetkel pooleli",
-    "An error occured during the import: {error}" : "Importimisel tekkis viga: {error}",
     "Cancel Dropbox files import" : "Katkesta Dropboxi failide import",
     "Your Dropbox storage is empty" : "Sinu Dropboxi andmeruum on tühi",
     "_{amount} file imported_::_{amount} files imported_" : ["{amount} fail on imporditud","{amount} faili on imporditud"]

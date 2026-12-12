@@ -49,7 +49,6 @@ OC.L10N.register(
     "Import Dropbox files" : "Dropbox ھۆججىتىنى ئەكىرىڭ",
     "Your Dropbox storage is bigger than your remaining space left ({formSpace})" : "Dropbox ساقلاش بوشلۇقىڭىز قالغان بوشلۇقتىن چوڭ ({formSpace})",
     "Import job is currently running" : "ھازىر ئىمپورت خىزمىتى ئىجرا بولۇۋاتىدۇ",
-    "An error occured during the import: {error}" : "ئىمپورت جەريانىدا خاتالىق كۆرۈلدى: {error}",
     "Cancel Dropbox files import" : "Dropbox ھۆججەتلىرىنى ئىمپورت قىلىشنى ئەمەلدىن قالدۇرۇڭ",
     "Your Dropbox storage is empty" : "Dropbox ساقلاش بوشلۇقىڭىز قۇرۇق",
     "_{amount} file imported_::_{amount} files imported_" : ["{amount} ھۆججەت كىرگۈزۈلدى","{amount} ھۆججەت كىرگۈزۈلدى"]

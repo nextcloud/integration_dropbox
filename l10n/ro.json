@@ -47,7 +47,6 @@
     "Import Dropbox files" : "Importă fișierele Dropbox",
     "Your Dropbox storage is bigger than your remaining space left ({formSpace})" : "Spațiul tău de stocare Dropbox este mai mare decât spațiul rămas ({formSpace})",
     "Import job is currently running" : "Sarcina de import rulează în acest moment",
-    "An error occured during the import: {error}" : "A apărut o eroare la import: {error}",
     "Cancel Dropbox files import" : "Anulează importul fișierelor Dropbox",
     "Your Dropbox storage is empty" : "Spațiul tău de stocare Dropbox este gol",
     "_{amount} file imported_::_{amount} files imported_" : ["{amount} fișier importat","{amount} fișiere importate","{amount} de fișiere importate"]

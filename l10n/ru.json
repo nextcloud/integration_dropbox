@@ -47,7 +47,6 @@
     "Import Dropbox files" : "Импорт файлов Dropbox",
     "Your Dropbox storage is bigger than your remaining space left ({formSpace})" : "Хранилище Dropbox превышает оставшееся свободное место ({formSpace})",
     "Import job is currently running" : "Задание импорта выполняется",
-    "An error occured during the import: {error}" : "Во время импорта произошла ошибка: {error}",
     "Cancel Dropbox files import" : "Отменить импорт файлов Dropbox",
     "Your Dropbox storage is empty" : "Хранилище Dropbox пусто",
     "_{amount} file imported_::_{amount} files imported_" : ["Импортирован {amount} файл","Импортировано {amount} файла","Импортировано {amount} файлов","Импортировано {amount} файла"]

@@ -47,7 +47,6 @@
     "Import Dropbox files" : "Ingiza faili za Dropbox",
     "Your Dropbox storage is bigger than your remaining space left ({formSpace})" : "Hifadhi yako ya Dropbox ni kubwa kuliko nafasi yako iliyosalia ({formSpace})",
     "Import job is currently running" : "Kazi ya uingizaji inafanya kazi sasa",
-    "An error occured during the import: {error}" : "Hitilafu ilitokea wakati wa kuleta: {error}",
     "Cancel Dropbox files import" : "Ghairi uletaji wa faili za Dropbox",
     "Your Dropbox storage is empty" : "Hifadhi yako ya Dropbox ni tupu",
     "_{amount} file imported_::_{amount} files imported_" : ["{amount} file imported","{amount} faili zilizoingizwa"]

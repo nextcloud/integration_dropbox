@@ -47,7 +47,6 @@
     "Import Dropbox files" : "Naimportovat soubory z Dropbox",
     "Your Dropbox storage is bigger than your remaining space left ({formSpace})" : "Objem dat na vámi využívaném úložišti Dropbox je větší, než volné místo ({formSpace}), které zbývá na Nextcloud",
     "Import job is currently running" : "Právě probíhá úloha importu",
-    "An error occured during the import: {error}" : "Při importu došlo k chybě: {error}",
     "Cancel Dropbox files import" : "Zrušit import souborů z Dropbox",
     "Your Dropbox storage is empty" : "Vámi využívané úložiště na Dropbox je prázdné",
     "_{amount} file imported_::_{amount} files imported_" : ["Naimportován {amount} soubor","Naimportovány {amount} soubory","Naimportováno {amount} souborů","Naimportovány {amount} soubory"]

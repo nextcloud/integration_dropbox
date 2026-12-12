@@ -49,7 +49,6 @@ OC.L10N.register(
     "Import Dropbox files" : "ນຳເຂົ້າໄຟລ໌ Dropbox",
     "Your Dropbox storage is bigger than your remaining space left ({formSpace})" : "ບ່ອນເກັບຂໍ້ມູນ Dropbox ຂອງທ່ານມີຂະໜາດໃຫຍ່ກວ່າພື້ນທີ່ວ່າງທີ່ເຫຼືອຢູ່ ({formSpace})",
     "Import job is currently running" : "ວຽກການນຳເຂົ້າກຳລັງດຳເນີນການຢູ່",
-    "An error occured during the import: {error}" : "ເກີດຂໍ້ຜິດພາດຂຶ້ນໃນລະຫວ່າງການນຳເຂົ້າ: {error}",
     "Cancel Dropbox files import" : "ຍົກເລີກການນຳເຂົ້າໄຟລ໌ Dropbox",
     "Your Dropbox storage is empty" : "ບ່ອນເກັບຂໍ້ມູນ Dropbox ຂອງທ່ານວ່າງເປົ່າ",
     "_{amount} file imported_::_{amount} files imported_" : ["ນຳເຂົ້າໄຟລ໌ {amount} ລາຍການແລ້ວ"]
