@@ -9,6 +9,23 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
 
+## [6.1.0] - 2026-12-17
+
+### New
+
+- Add admin audit logging for account connections, admin settings changes, and imports [#168](https://github.com/nextcloud/integration_dropbox/pull/168) @AndyScherzinger
+- Add support for Nextcloud 36 [#167](https://github.com/nextcloud/integration_dropbox/pull/167) @lukasdotcom
+
+### Changed
+
+- Update dependencies and workflows [#167](https://github.com/nextcloud/integration_dropbox/pull/167) @lukasdotcom
+
+### Fixed
+
+- Fix spelling in user-facing strings [#166](https://github.com/nextcloud/integration_dropbox/pull/166) @rakekniven
+- Throw `UnknownNotificationException` for unknown notifications [#146](https://github.com/nextcloud/integration_dropbox/pull/146) @tsueri
+- Update translations from Transifex
+
 ## [5.0.0] - 2026-08-04
 
 ### Breaking changes
