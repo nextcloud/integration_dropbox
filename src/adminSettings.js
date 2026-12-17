@@ -4,6 +4,7 @@
  */
 
 import { createApp } from 'vue'
+import '@nextcloud/dialogs'
 import AdminSettings from './components/AdminSettings.vue'
 
 const app = createApp(AdminSettings)
