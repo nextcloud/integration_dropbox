@@ -16,6 +16,7 @@ OC.L10N.register(
     "Dropbox integration allows you to automatically import your Dropbox files into Nextcloud." : "Dropbox integrazioarekin zure Dropbox fitxategiak automatikoki inporta ditzakezu Nextcloudera.",
     "Dropbox admin options saved" : "Dropbox administratzaile aukerak ondo gorde dira",
     "Failed to save Dropbox admin options" : "Ezin izan dira gorde Dropbox administratzailearen aukerak gorde",
+    "If you want your Nextcloud users to authenticate to Dropbox using your Dropbox OAuth app, create one in Dropbox." : "Zure Nextcloud erabiltzaileek zure Dropbox OAuth aplikazioa erabiliz Dropbox-en autentifikatzea nahi baduzu, sortu aplikazio bat Dropbox-en.",
     "Dropbox developer settings" : "Dropbox garatzaile ezarpenak",
     "Make sure your give those permissions to your app:" : "Ziurtatu zure aplikazioari baimen hauek ematen dizkiozula:",
     "No need to add any redirect URI." : "Ez da birbideratze URI-rik gehitu beharrik.",
@@ -35,6 +36,7 @@ OC.L10N.register(
     "Failed to start importing Dropbox storage" : "Ezin izan da Dropbox biltegia inportatzen hasi",
     "Choose where to write imported files" : "Aukeratu non idatzi inportatutako fitxategiak",
     "Dropbox data migration" : "Dropbox datu migrazioa",
+    "Your administrator has not yet configured this integration." : "Zure administratzaileak oraindik ez du integrazio hau konfiguratu.",
     "If you have trouble authenticating, ask your Nextcloud administrator to check Dropbox admin settings." : "Autentifikatzeko arazoak baldin badauzkazu, galdegin zure Nextcloud administratzaileari Dropbox administratzaile ezarpenak begiratzeko.",
     "Connect to Dropbox to get an access code" : "Konektatu Dropboxekin, atzitzeko kode bat lortzeko.",
     "Dropbox access code" : "Dropbox sarbide-kodea",
@@ -47,6 +49,7 @@ OC.L10N.register(
     "Import Dropbox files" : "Inportatu Dropbox fitxategiak",
     "Your Dropbox storage is bigger than your remaining space left ({formSpace})" : "Zure Dropbox biltegia handiagoa da gelditzen zaizun lekua baino ({formSpace})",
     "Import job is currently running" : "Inportazio lana martxan dago",
+    "An error occurred during the import: {error}" : "Errore bat gertatu da inportazioan: {error}",
     "Cancel Dropbox files import" : "Utzi bertan behera Dropbox inportazioa",
     "Your Dropbox storage is empty" : "Zure Dropbox biltegia hutsik dago",
     "_{amount} file imported_::_{amount} files imported_" : ["Fitxategi {amount} inportatu da","{amount} fitxategi inportatu dira"]
