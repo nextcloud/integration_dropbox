@@ -7,7 +7,7 @@
     "Token is not valid anymore. Impossible to refresh it." : "權杖不再有效。無法重新整理。",
     "Could not access file due to failed authentication." : "因為驗證失敗，無法存取檔案。",
     "OAuth access token refused" : "OAuth 存取權杖被拒絕",
-    "Connected accounts" : "已連線的帳號",
+    "Connected accounts" : "已連結的帳號",
     "Data migration" : "資料遷移",
     "Dropbox integration" : "Dropbox 整合",
     "Import Dropbox data in Nextcloud" : "將 Dropbox 資料匯入 Nextcloud",
