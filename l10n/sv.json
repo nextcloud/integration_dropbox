@@ -4,7 +4,7 @@
     "_%n file was imported from Dropbox storage._::_%n files were imported from Dropbox storage._" : ["%n fil importerades från Dropbox-lagringen.","%n filer importerades från Dropbox-lagringen."],
     "Bad HTTP method" : "Felaktig HTTP-metod",
     "Bad credentials" : "Ogiltiga inloggningsuppgifter",
-    "Token is not valid anymore. Impossible to refresh it." : "Det går inte att uppdatera token eftersom den inte längre är giltig.",
+    "Token is not valid anymore. Impossible to refresh it." : "Det går inte att förnya token eftersom den inte längre är giltig.",
     "Could not access file due to failed authentication." : "Filen kunde inte nås eftersom autentiseringen misslyckades.",
     "OAuth access token refused" : "Åtkomsttoken för OAuth avvisades",
     "Connected accounts" : "Anslutna konton",
