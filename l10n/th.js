@@ -5,7 +5,7 @@ OC.L10N.register(
     "Dropbox" : "Dropbox",
     "_%n file was imported from Dropbox storage._::_%n files were imported from Dropbox storage._" : ["นำเข้า %n ไฟล์จากพื้นที่จัดเก็บ Dropbox แล้ว"],
     "Bad HTTP method" : "เมธอด HTTP ไม่ถูกต้อง",
-    "Bad credentials" : "ข้อมูลรับรองไม่ถูกต้อง",
+    "Bad credentials" : "ข้อมูลประจำตัวไม่ถูกต้อง",
     "Token is not valid anymore. Impossible to refresh it." : "โทเค็นใช้ไม่ได้อีกต่อไปและไม่สามารถรีเฟรชได้",
     "Could not access file due to failed authentication." : "เข้าถึงไฟล์ไม่ได้เนื่องจากการยืนยันตัวตนไม่สำเร็จ",
     "OAuth access token refused" : "โทเค็นการเข้าถึง OAuth ถูกปฏิเสธ",
